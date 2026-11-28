@@ -75,3 +75,12 @@ If you add a check to `tests/container/inside.sh`, bump `checks_total`.
 Update `README.md` (role status table), `CHANGELOG.md`, and the affected
 `docs/` file in the same change as the code. A change the user will notice,
 or one that cannot be undone, also goes in `docs/operating-notes.md`.
+
+## Merging
+
+Merge pull requests with a merge commit (`gh pr merge N --merge`), never
+rebase or squash: the history is a run of "Merge pull request #N" commits
+(owner, 2026-11-21, confirmed 2026-11-28). Merge only after every check on
+the PR's head commit passes. GitHub deletes the head branch on merge (repo
+setting `delete_branch_on_merge`, on since 2026-11-28), so do not pass
+`--delete-branch`.
