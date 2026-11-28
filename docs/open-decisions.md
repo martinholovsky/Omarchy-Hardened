@@ -1217,9 +1217,10 @@ whatever server DHCP hands out:
   hotel resolvers). Validation proves the answer is authentic only for signed
   zones, and it does not hide queries.
 - `DNS=` accepts `address:port#name`, so resolved can forward to a local
-  resolver on another port. Resolved keeps its stub, the Docker listener and
-  per-link DNS (Tailscale, D-10). This is not the "replace resolved" item
-  under the roadmap's "Do not adopt".
+  resolver on another port. Resolved stays the system resolver, with its stub
+  and the Docker listener, so this is not the "replace resolved" item under
+  the roadmap's "Do not adopt". Whether Tailscale's per-link DNS (D-10)
+  still routes alongside a global `DNS=` is not tested (see below).
 
 **DoH would need a forwarder.** `dnscrypt-proxy` is in Arch `extra` (2.1.20;
 ISC; DNSCrypt/dnscrypt-proxy, active). It speaks DoH on 443 and DNSCrypt. It
