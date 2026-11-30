@@ -134,7 +134,7 @@ audits on every commit, plus the online ones (impostor commits, known-vulnerable
 actions) with your `gh auth token` when a file under `.github/` or
 `.pre-commit-config.yaml` is staged. It fails if zizmor is missing or another
 version, or if `gh` is not logged in while CI config is staged
-(`ZIZMOR_OFFLINE=1` skips only the online audits). It runs locally only; CI
+(`ZIZMOR_GATE_OFFLINE=1` skips only the online audits). It runs locally only; CI
 skips it.
 
 `tests/container/run.sh` seeds the PAM and ufw state Omarchy leaves behind,
