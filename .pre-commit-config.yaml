@@ -66,3 +66,14 @@ repos:
         language: system
         pass_filenames: false
         files: ^(roles/control_panel/files/.*\.py|tests/panel/.*\.py)$
+
+  # Copied checker: scripts/check-mermaid.py (from SOTA-skills, header names the commit). Needs mmdc
+  # (npm install -g --allow-scripts=puppeteer @mermaid-js/mermaid-cli); a missing renderer fails.
+  - repo: local
+    hooks:
+      - id: mermaid
+        name: Every Mermaid diagram in staged Markdown parses
+        entry: python3 scripts/check-mermaid.py
+        language: system
+        files: '\.(md|markdown)$'
+        stages: [pre-commit]
