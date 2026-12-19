@@ -72,8 +72,8 @@ If you add a check to `tests/container/inside.sh`, bump `checks_total`.
 
 ## Docs
 
-Update `README.md` (role status table), `CHANGELOG.md`, and the affected
-`docs/` file in the same change as the code. A change the user will notice,
+Update `docs/roles.md` (role status table), `README.md` if a role is added,
+removed or changes status, `CHANGELOG.md`, and the affected `docs/` file in the same change as the code. A change the user will notice,
 or one that cannot be undone, also goes in `docs/operating-notes.md`.
 
 ## Merging
