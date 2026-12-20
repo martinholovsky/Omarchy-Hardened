@@ -74,14 +74,14 @@ flowchart LR
   end
   DISK[(LUKS disk, A6)]
 
-  LAN -->|inbound| FW --> HOST
-  TS -->|tailscale0, bypasses ufw| HOST
-  APPS -->|outbound| OS --> LAN
-  AG -->|HTTP(S) only| PX --> LAN
-  APPS -->|privilege request| AUTH --> ROOT
-  APPS -->|syscalls| KERN
-  MIR -->|signed packages| PKG --> ROOT
-  FH -->|verified apps| APPS
+  LAN -->|"inbound"| FW --> HOST
+  TS -->|"tailscale0, bypasses ufw"| HOST
+  APPS -->|"outbound"| OS --> LAN
+  AG -->|"HTTP(S) only"| PX --> LAN
+  APPS -->|"privilege request"| AUTH --> ROOT
+  APPS -->|"syscalls"| KERN
+  MIR -->|"signed packages"| PKG --> ROOT
+  FH -->|"verified apps"| APPS
   ROOT --- DISK
 ```
 
