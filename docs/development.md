@@ -9,7 +9,8 @@ uses podman only).
 The `mermaid` pre-commit hook also needs mermaid-cli
 (`npm install -g --allow-scripts=puppeteer @mermaid-js/mermaid-cli`): `scripts/check-mermaid.py`, copied
 from SOTA-skills (its header names the commit), fails on a Mermaid diagram that does not parse and on a
-missing renderer.
+missing renderer. CI's lint job skips this hook (`SKIP: gitleaks,mermaid` in
+`.github/workflows/ci.yml`; the runner has no renderer), so diagrams are checked only at commit time.
 
 ```bash
 uv sync                                    # locked ansible-core, ansible-lint, yamllint
