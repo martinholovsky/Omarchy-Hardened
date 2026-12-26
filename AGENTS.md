@@ -13,6 +13,9 @@ Where local data lives (what is tracked, what must never be deleted, what is
 rebuildable, what sits outside the repo): `CLAUDE.md`, "Where project data
 lives".
 
+Threat model: `docs/threat-model.md`
+Current status: `docs/open-items.md`
+
 ## Rules
 
 - **Never implement a stub role until its decision in `docs/open-decisions.md`
